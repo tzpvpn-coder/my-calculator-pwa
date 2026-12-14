@@ -1,0 +1,21 @@
+
+{
+  "id": "./",
+  "name": "My Calculator",
+  "short_name": "Calculator",
+  "description": "Offline Calculator PWA",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#111827",
+  "theme_color": "#111827",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

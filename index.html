@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="my">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111827">
+  <meta name="description" content="Offline Calculator PWA">
+  <title>My Calculator</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="calculator">
+    <header>
+      <div>
+        <h1>Calculator</h1>
+        <p>Offline Calculator</p>
+      </div>
+      <span class="status">PWA</span>
+    </header>
+
+    <section class="display">
+      <div id="history"></div>
+      <div id="screen">0</div>
+    </section>
+
+    <section class="buttons">
+      <button class="function" data-action="clear">AC</button>
+      <button class="function" data-action="delete">DEL</button>
+      <button class="function" data-value="%">%</button>
+      <button class="operator" data-value="÷">÷</button>
+
+      <button data-value="7">7</button>
+      <button data-value="8">8</button>
+      <button data-value="9">9</button>
+      <button class="operator" data-value="×">×</button>
+
+      <button data-value="4">4</button>
+      <button data-value="5">5</button>
+      <button data-value="6">6</button>
+      <button class="operator" data-value="-">−</button>
+
+      <button data-value="1">1</button>
+      <button data-value="2">2</button>
+      <button data-value="3">3</button>
+      <button class="operator" data-value="+">+</button>
+
+      <button data-action="sign">+/−</button>
+      <button data-value="0">0</button>
+      <button data-value=".">.</button>
+      <button class="equal" data-action="calculate">=</button>
+    </section>
+
+    <footer>My Calculator PWA</footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
